@@ -1,0 +1,1 @@
+import{ct as e,pt as t}from"./ContextoDaPessoa-yqzlx-SW.js";import{c as n}from"./opcoes-C5suTFpt.js";var r=t({triggers:e(n).catch(`nenhuma`)});function i(e){return r.parse(typeof e==`object`&&e?e:{})}export{i as t};
