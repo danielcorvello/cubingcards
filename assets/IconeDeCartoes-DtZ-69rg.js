@@ -1,0 +1,1 @@
+import{t as e}from"./createLucideIcon-q4Kk_pCV.js";var t=e(`leque-de-cartoes`,[[`path`,{d:`M12 18.5 8.24 19.87 3.45 6.71 8 5.06`,key:`esquerda`}],[`path`,{d:`M12 18.5l3.76 1.37 4.79-13.16L16 5.06`,key:`direita`}],[`rect`,{x:`8`,y:`4.5`,width:`8`,height:`14`,rx:`1.5`,key:`frente`}]]);export{t};
